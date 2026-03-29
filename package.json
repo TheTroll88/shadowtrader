@@ -1,0 +1,35 @@
+{
+  "name": "shadowtrader",
+  "version": "1.0.0",
+  "description": "Private encrypted Solana trading agent built with SolRouter",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "solana",
+    "trading",
+    "privacy",
+    "solrouter",
+    "encrypted-ai"
+  ],
+  "author": "Nathaniel Crigger",
+  "license": "ISC",
+  "dependencies": {
+    "@solrouter/sdk": "^1.0.1",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "ora": "^5.4.1",
+    "tsx": "^4.20.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  }
+}
