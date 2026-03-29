@@ -1,0 +1,31 @@
+ShadowTrader - Solrouter Bounty Submission Copy
+
+Title:
+ShadowTrader: Private Encrypted Solana Trading Agent
+
+Submission blurb:
+I built ShadowTrader, a private Solana trading agent powered by SolRouter SDK and agent tools. It provides encrypted token analysis, encrypted portfolio audits, and private strategy generation so trading intent and alpha stay confidential. The project includes a working TypeScript CLI, setup docs, and demo flow. It combines SolRouter encrypted chat with tool-augmented market research for practical, production-style workflows.
+
+What I built:
+- Encrypted token analysis command
+- Encrypted wallet portfolio risk audit command
+- Private strategy generation with BRAID reasoning
+- Tool-augmented research flow through SolRouter agent endpoint
+- Full README with setup and command examples
+
+Repository:
+https://github.com/TheTroll88/shadowtrader
+
+Suggested X post (5-part thread):
+1) Built ShadowTrader: a private Solana trading agent using SolRouter encrypted inference. Your prompts are your edge, so they should stay private.
+2) Added encrypted token analysis + encrypted portfolio risk audits. The analysis logic runs without exposing raw research intent.
+3) Integrated tool-assisted market research + private strategy generation, so it is practical, not just a demo.
+4) Why this matters: strategy leaks kill edge. Private inference should be default for serious trading workflows.
+5) Repo + demo flow live. Built for the Solrouter bounty. @SolRouterAI
+
+Demo checklist:
+- Show `balance`
+- Show `price SOL`
+- Show `analyze BONK`
+- Show `audit <wallet>`
+- Show `strategy --market ... --risk balanced`
